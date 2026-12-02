@@ -126,9 +126,6 @@ training and threshold selection make this a lengthy run.
 `RUN_PROFILE = "smoke"` uses smaller budgets to check the workflow.
 Smoke scores should not be reported as research results.
 
-Saved outputs can be read without rerunning the models. Version 3 expands the
-Markdown explanations while preserving the code and outputs from version 2.
-
 ## Limitations
 
 The holdout contains only 11 Fast-positive and 22 Monitor-positive cases.
